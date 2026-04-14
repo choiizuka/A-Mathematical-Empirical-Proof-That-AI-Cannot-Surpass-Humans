@@ -121,6 +121,10 @@ $$(A \subseteq H) \land (Performance(H) > Performance(A))$$
 
 ---
 
+## 当レポートに関する記事
+
+- [https://choappceo.wordpress.com/2026/04/14/decisive-mistake-ai-vs-human-proof/](https://choappceo.wordpress.com/2026/04/14/decisive-mistake-ai-vs-human-proof/)
+
 ## 付録 / Appendix
 
 - [https://github.com/choiizuka/Choiizuka-Spec](https://github.com/choiizuka/Choiizuka-Spec)
